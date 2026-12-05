@@ -460,6 +460,7 @@ W.specs["thirds"] = { kind = "ratio", orientation = "columns", overflow = "exten
 W.specs["wide-centre"] = { kind = "ratio", orientation = "columns", overflow = "last", fill = "largest", underfill = "hold", grid_columns = 0, cells = { { 100 }, { 100 }, { 100 } }, weights = { 20, 60, 20 } }
 W.specs["stacked"] = { kind = "ratio", orientation = "rows", overflow = "last", fill = "largest", underfill = "rescale", grid_columns = 0, cells = { { 100 }, { 100 } }, weights = { 50, 50 } }
 W.specs["grid"] = { kind = "grid", orientation = "columns", overflow = "last", fill = "largest", underfill = "rescale", grid_columns = 0, cells = { { 100 }, { 100 } }, weights = { 50, 50 } }
+W.specs["custom-hd5x"] = { kind = "ratio", orientation = "columns", overflow = "last", fill = "largest", underfill = "rescale", grid_columns = 0, cells = { { 100 }, { 100 }, { 100 } }, weights = { 80, 10, 10 } }
 
 W.register("even")
 W.register("focus")
@@ -470,6 +471,7 @@ W.register("thirds")
 W.register("wide-centre")
 W.register("stacked")
 W.register("grid")
+W.register("custom-hd5x")
 
 W.begin_workspaces()
 W.set_workspace("1", "dwindle")
@@ -482,7 +484,7 @@ W.set_workspace("7", "dwindle")
 W.set_workspace("8", "dwindle")
 W.set_workspace("9", "dwindle")
 W.set_workspace("10", "dwindle")
-W.set_workspace("11", "scrolling")
+W.set_workspace("11", "dwindle")
 W.finish_workspaces()
 
 W.reset_apps()

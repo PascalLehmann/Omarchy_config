@@ -11,3 +11,4 @@ o.bind("SUPER + Y", "Redo park", hl.dsp.global("tech.greyforge.reprieve:redo"))
 o.bind("SUPER + Z", "Restore parked window", hl.dsp.global("tech.greyforge.reprieve:undo"))
 o.bind("SUPER_L", "Show workspace numbers",
 o.bind("SUPER_R", "Show workspace numbers",
+o.rebind("SUPER + SHIFT + C", "VS Code", { launch = "code" })

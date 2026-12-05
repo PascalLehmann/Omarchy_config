@@ -13,7 +13,6 @@
           "verticalFormat": "HH\n—\nmm"
         },
         {
-          "id": "omarchy.elsewhen",
           "cities": [
             {
               "name": "Berlin",
@@ -35,7 +34,8 @@
               "name": "New York",
               "zone": "America/New_York"
             }
-          ]
+          ],
+          "id": "omarchy.elsewhen"
         },
         {
           "id": "omarchy.weather"
@@ -50,22 +50,31 @@
           "id": "omarchy.system-update"
         }
       ],
+      "centerBegin": [],
+      "centerEnd": [
+        {
+          "id": "gona.launcher"
+        },
+        {
+          "id": "omaplug"
+        }
+      ],
       "left": [
         {
           "id": "omarchy.menu"
         },
         {
-          "id": "tornikegomareli.spaces",
-          "holdSuperNumbers": true,
-          "perMonitor": true,
-          "showIcons": true,
-          "showApps": "all",
-          "iconStyle": "color",
-          "labelStyle": "number",
-          "pillHeight": 0,
-          "density": "compact",
           "activeStyle": "subtle",
-          "hideEmpty": false
+          "density": "compact",
+          "hideEmpty": false,
+          "holdSuperNumbers": true,
+          "iconStyle": "color",
+          "id": "tornikegomareli.spaces",
+          "labelStyle": "number",
+          "perMonitor": true,
+          "pillHeight": 0,
+          "showApps": "all",
+          "showIcons": true
         },
         {
           "id": "omarchy.active-window"
@@ -94,8 +103,8 @@
           "id": "io.github.twiking.omacontrol"
         },
         {
-          "id": "nixfred.doctor",
-          "iconStyle": "badge"
+          "iconStyle": "badge",
+          "id": "nixfred.doctor"
         },
         {
           "id": "pretty.omagen"
@@ -113,6 +122,9 @@
           "id": "omarchy.network"
         },
         {
+          "id": "omarchy.mv7plus"
+        },
+        {
           "id": "omarchy.audio"
         },
         {
@@ -120,16 +132,7 @@
         },
         {
           "id": "omarchy.power",
-          "showPercentage": true
-        }
-      ],
-      "centerBegin": [],
-      "centerEnd": [
-        {
-          "id": "gona.launcher"
-        },
-        {
-          "id": "omaplug"
+          "showPercentage": false
         }
       ],
       "tray": []
@@ -137,17 +140,26 @@
     "position": "top",
     "transparent": false
   },
+  "cloneSourceRestores": [
+    "io.github.sirjul1337.lock-explorer"
+  ],
+  "disabledPlugins": [
+    "omarchy.lock"
+  ],
+  "dock": {
+    "visibility": "hidden"
+  },
   "idle": {
     "lock": 300,
     "screensaver": 150
   },
   "plugins": [
     {
-      "id": "io.github.sirjul1337.lock-explorer",
-      "tourSeen": true,
-      "openAs": "panel",
       "boot": "terminal",
-      "design": "seismograph"
+      "design": "seismograph",
+      "id": "io.github.sirjul1337.lock-explorer",
+      "openAs": "panel",
+      "tourSeen": true
     },
     {
       "id": "bobbynicholas.omaland"
@@ -159,11 +171,5 @@
       "id": "expose.window-overview"
     }
   ],
-  "version": 1,
-  "disabledPlugins": [
-    "omarchy.lock"
-  ],
-  "cloneSourceRestores": [
-    "io.github.sirjul1337.lock-explorer"
-  ]
+  "version": 1
 }
